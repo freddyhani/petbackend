@@ -1,0 +1,11 @@
+C:\Users\freddy hani\Downloads\ss\PetLife.Domain\bin\Debug\net9.0\PetLife.Domain.deps.json
+C:\Users\freddy hani\Downloads\ss\PetLife.Domain\bin\Debug\net9.0\PetLife.Domain.dll
+C:\Users\freddy hani\Downloads\ss\PetLife.Domain\bin\Debug\net9.0\PetLife.Domain.pdb
+C:\Users\freddy hani\Downloads\ss\PetLife.Domain\obj\Debug\net9.0\PetLife.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\freddy hani\Downloads\ss\PetLife.Domain\obj\Debug\net9.0\PetLife.Domain.AssemblyInfoInputs.cache
+C:\Users\freddy hani\Downloads\ss\PetLife.Domain\obj\Debug\net9.0\PetLife.Domain.AssemblyInfo.cs
+C:\Users\freddy hani\Downloads\ss\PetLife.Domain\obj\Debug\net9.0\PetLife.Domain.csproj.CoreCompileInputs.cache
+C:\Users\freddy hani\Downloads\ss\PetLife.Domain\obj\Debug\net9.0\PetLife.Domain.dll
+C:\Users\freddy hani\Downloads\ss\PetLife.Domain\obj\Debug\net9.0\refint\PetLife.Domain.dll
+C:\Users\freddy hani\Downloads\ss\PetLife.Domain\obj\Debug\net9.0\PetLife.Domain.pdb
+C:\Users\freddy hani\Downloads\ss\PetLife.Domain\obj\Debug\net9.0\ref\PetLife.Domain.dll
